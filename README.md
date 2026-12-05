@@ -28,6 +28,7 @@
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original.svg" width="50" alt="Vue" />
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nuxtjs/nuxtjs-original.svg" width="50" alt="Nuxt" />
     <img src="https://pinia.vuejs.org/logo.svg" width="50" alt="Pinia" />
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angular/angular-original.svg" width="50" alt="Angular" />
   </p>
 </div>
 
