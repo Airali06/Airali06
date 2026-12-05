@@ -36,7 +36,7 @@
   <p>
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" width="50" alt="PHP" />
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" width="50" alt="C#" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dotnetcore/dotnetcore-original.svg" width="50" alt=".NET" />
+<img src="https://raw.githubusercontent.com/dotnet/brand/main/logo/dotnet-logo.svg" width="50" alt=".NET" />
   </p>
 
 </div>
